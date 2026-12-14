@@ -17,7 +17,7 @@ if linkage != nil
 end
 
 target 'HUMAN_Demo' do
-  pod 'HUMAN', '5.3.3'
+  # HUMAN iOS SDK is linked with Swift Package Manager (human-security-ios-sdk-spm 5.3.3).
 
   config = use_native_modules!
 

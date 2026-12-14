@@ -6,8 +6,8 @@ A React Native demo app showcasing the HUMAN Bot Defender SDK integration using 
 
 | Platform | SDK | Version |
 |----------|-----|---------|
-| iOS | HUMAN (CocoaPod) | 5.0.0 |
-| Android | com.humansecurity:sdk | 5.0.0 |
+| iOS | HUMAN (Swift Package Manager) | 5.3.3 |
+| Android | com.humansecurity:sdk | 5.3.3 |
 | React Native | react-native | 0.79.4 |
 
 ## What the app does
@@ -23,7 +23,7 @@ A React Native demo app showcasing the HUMAN Bot Defender SDK integration using 
 
 - **Node**: >= 18
 - **Android**: Android Studio, JDK 17, an emulator or device with USB debugging
-- **iOS**: Xcode, CocoaPods (`gem install cocoapods`), an iPhone simulator or device
+- **iOS**: Xcode, CocoaPods (`gem install cocoapods`) for React Native, an iPhone simulator or device. The HUMAN SDK itself is resolved as a Swift package.
 
 ## Setup
 
