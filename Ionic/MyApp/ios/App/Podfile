@@ -1,6 +1,6 @@
 require_relative '../../node_modules/@capacitor/ios/scripts/pods_helpers'
 
-platform :ios, '13.0'
+platform :ios, '15.0'
 use_frameworks!
 
 # workaround to avoid Xcode caching of Pods that requires
@@ -19,10 +19,15 @@ end
 
 target 'App' do
   capacitor_pods
-  pod 'HUMAN', '5.3.3'
-  # Add your Pods here
+  # HUMAN iOS SDK is linked with Swift Package Manager (human-security-ios-sdk-spm 5.3.3).
 end
 
 post_install do |installer|
   assertDeploymentTarget(installer)
+  # Xcode 27's simulator SDK no longer accepts an iOS 13 deployment target.
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+    end
+  end
 end

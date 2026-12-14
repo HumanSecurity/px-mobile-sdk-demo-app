@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1F751C3D86519FFEF22EB9D6 /* Pods_HUMAN_SDK_Demo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 314B1149F2781AB6E5E4F1B1 /* Pods_HUMAN_SDK_Demo.framework */; };
+		30D60095F220EA507F22A7DA /* HUMAN_SDK in Embed Frameworks */ = {isa = PBXBuildFile; productRef = CA4EBC18C87A43A18DAD8921 /* HUMAN_SDK */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		6A70CB00272E7B2100909C25 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A70CAFF272E7B2100909C25 /* AppDelegate.swift */; };
 		6A70CB02272E7B2100909C25 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A70CB01272E7B2100909C25 /* SceneDelegate.swift */; };
 		6A70CB04272E7B2100909C25 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A70CB03272E7B2100909C25 /* LoginViewController.swift */; };
@@ -22,12 +22,10 @@
 		6AF4697427343D6100133205 /* ProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF4697327343D6100133205 /* ProductsViewController.swift */; };
 		6AF469762734442D00133205 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF469752734442D00133205 /* Product.swift */; };
 		6AF4697827344C4300133205 /* ProductCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF4697727344C4300133205 /* ProductCell.swift */; };
+		CA1DB6FD059B93AE002D47C8 /* HUMAN_SDK in Frameworks */ = {isa = PBXBuildFile; productRef = CA4EBC18C87A43A18DAD8921 /* HUMAN_SDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		273914B1E7B396D5E3548B09 /* Pods-PerimeterX_SDK_Demo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PerimeterX_SDK_Demo.release.xcconfig"; path = "Target Support Files/Pods-PerimeterX_SDK_Demo/Pods-PerimeterX_SDK_Demo.release.xcconfig"; sourceTree = "<group>"; };
-		314B1149F2781AB6E5E4F1B1 /* Pods_HUMAN_SDK_Demo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_HUMAN_SDK_Demo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		6A239402292B962600B7B49D /* PerimeterX_SDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = PerimeterX_SDK.xcframework; sourceTree = "<group>"; };
 		6A70CAFC272E7B2100909C25 /* HUMAN_SDK_Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HUMAN_SDK_Demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6A70CAFF272E7B2100909C25 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		6A70CB01272E7B2100909C25 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -44,10 +42,6 @@
 		6AF4697327343D6100133205 /* ProductsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsViewController.swift; sourceTree = "<group>"; };
 		6AF469752734442D00133205 /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
 		6AF4697727344C4300133205 /* ProductCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCell.swift; sourceTree = "<group>"; };
-		8AF7D36E7B4617EAC381B3F5 /* Pods-HUMAN_SDK_Demo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HUMAN_SDK_Demo.debug.xcconfig"; path = "Target Support Files/Pods-HUMAN_SDK_Demo/Pods-HUMAN_SDK_Demo.debug.xcconfig"; sourceTree = "<group>"; };
-		8BC4315347AF385E952EDC0D /* Pods-PerimeterX_SDK_Demo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PerimeterX_SDK_Demo.debug.xcconfig"; path = "Target Support Files/Pods-PerimeterX_SDK_Demo/Pods-PerimeterX_SDK_Demo.debug.xcconfig"; sourceTree = "<group>"; };
-		A8E4826165F4CD9AC5555950 /* Pods-HUMAN_SDK_Demo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HUMAN_SDK_Demo.release.xcconfig"; path = "Target Support Files/Pods-HUMAN_SDK_Demo/Pods-HUMAN_SDK_Demo.release.xcconfig"; sourceTree = "<group>"; };
-		B32FED7A2C0CB85200DAC4A3 /* HUMAN.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:53CYT4DWJK:Perimeterx, Inc."; lastKnownFileType = wrapper.xcframework; path = HUMAN.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,41 +49,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1F751C3D86519FFEF22EB9D6 /* Pods_HUMAN_SDK_Demo.framework in Frameworks */,
+				CA1DB6FD059B93AE002D47C8 /* HUMAN_SDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		45C5D5D57C5BABCC68E4E67B /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				8BC4315347AF385E952EDC0D /* Pods-PerimeterX_SDK_Demo.debug.xcconfig */,
-				273914B1E7B396D5E3548B09 /* Pods-PerimeterX_SDK_Demo.release.xcconfig */,
-				8AF7D36E7B4617EAC381B3F5 /* Pods-HUMAN_SDK_Demo.debug.xcconfig */,
-				A8E4826165F4CD9AC5555950 /* Pods-HUMAN_SDK_Demo.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		5142412723B1EC2F086EA8D4 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				B32FED7A2C0CB85200DAC4A3 /* HUMAN.xcframework */,
-				6A239402292B962600B7B49D /* PerimeterX_SDK.xcframework */,
-				314B1149F2781AB6E5E4F1B1 /* Pods_HUMAN_SDK_Demo.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		6A70CAF3272E7B2000909C25 = {
 			isa = PBXGroup;
 			children = (
 				6A70CAFE272E7B2100909C25 /* HUMAN_SDK_Demo */,
 				6A70CAFD272E7B2100909C25 /* Products */,
-				45C5D5D57C5BABCC68E4E67B /* Pods */,
-				5142412723B1EC2F086EA8D4 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -202,17 +173,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 6A70CB10272E7B2300909C25 /* Build configuration list for PBXNativeTarget "HUMAN_SDK_Demo" */;
 			buildPhases = (
-				9D3D66613FE43B6B2629BD5E /* [CP] Check Pods Manifest.lock */,
 				6A70CAF8272E7B2100909C25 /* Sources */,
 				6A70CAF9272E7B2100909C25 /* Frameworks */,
 				6A70CAFA272E7B2100909C25 /* Resources */,
-				3DB1087D5AFABF892B1E797F /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = HUMAN_SDK_Demo;
+			packageProductDependencies = (
+				CA4EBC18C87A43A18DAD8921 /* HUMAN_SDK */,
+			);
 			productName = PerimeterX_SDK_Demo;
 			productReference = 6A70CAFC272E7B2100909C25 /* HUMAN_SDK_Demo.app */;
 			productType = "com.apple.product-type.application";
@@ -241,6 +213,9 @@
 				Base,
 			);
 			mainGroup = 6A70CAF3272E7B2000909C25;
+			packageReferences = (
+				F7B437DE1CE4E72DDCAE0C02 /* XCRemoteSwiftPackageReference "human-security-ios-sdk-spm" */,
+			);
 			productRefGroup = 6A70CAFD272E7B2100909C25 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -263,52 +238,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		3DB1087D5AFABF892B1E797F /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-HUMAN_SDK_Demo/Pods-HUMAN_SDK_Demo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-HUMAN_SDK_Demo/Pods-HUMAN_SDK_Demo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-HUMAN_SDK_Demo/Pods-HUMAN_SDK_Demo-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9D3D66613FE43B6B2629BD5E /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-HUMAN_SDK_Demo-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		6A70CAF8272E7B2100909C25 /* Sources */ = {
@@ -468,7 +397,6 @@
 		};
 		6A70CB11272E7B2300909C25 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8AF7D36E7B4617EAC381B3F5 /* Pods-HUMAN_SDK_Demo.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -499,7 +427,6 @@
 		};
 		6A70CB12272E7B2300909C25 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A8E4826165F4CD9AC5555950 /* Pods-HUMAN_SDK_Demo.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -550,6 +477,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F7B437DE1CE4E72DDCAE0C02 /* XCRemoteSwiftPackageReference "human-security-ios-sdk-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/PerimeterX/human-security-ios-sdk-spm";
+			requirement = {
+				kind = exactVersion;
+				version = 5.3.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CA4EBC18C87A43A18DAD8921 /* HUMAN_SDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7B437DE1CE4E72DDCAE0C02 /* XCRemoteSwiftPackageReference "human-security-ios-sdk-spm" */;
+			productName = HUMAN_SDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6A70CAF4272E7B2000909C25 /* Project object */;
 }

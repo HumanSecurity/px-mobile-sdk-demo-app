@@ -5,12 +5,8 @@ HUMAN is a cybersecurity company that protects organizations by disrupting digit
 ## Instructions
 ### iOS Demo App
 1. Download the demo app.
-2. Install [CocoaPods](https://cocoapods.org/).
-3. In the project's folder:
-    1. Open Terminal.
-    2. Run `pod install`.
-4. Open the project with Xcode (`HUMAN_SDK_Demo.xcworkspace`).
-5. Run the app.
+2. Open the project with Xcode (`HUMAN_SDK_Demo.xcodeproj`). Xcode fetches the HUMAN iOS SDK 5.3.3 Swift package (`human-security-ios-sdk-spm`).
+3. Run the app.
 
 
 ### Android Demo App
@@ -24,7 +20,7 @@ HUMAN is a cybersecurity company that protects organizations by disrupting digit
 2. Open Terminal.
 3. In the root directory, run `npm install`.
 4. iOS:
-    1. In the iOS root directory, run `pod install`.
+    1. In the iOS root directory, run `pod install` (React Native dependencies). The HUMAN iOS SDK is the 5.3.3 Swift package, not a CocoaPod.
     2. Open the project with Xcode (`HUMAN_Demo.xcworkspace`).
     3. Run the app.
 5. Android:
@@ -35,8 +31,7 @@ HUMAN is a cybersecurity company that protects organizations by disrupting digit
 ### Flutter Demo App
 1. Download the demo app.
 2. Open Terminal and run `flutter pub get`.
-3. In ios directory, run `pod install`.
-4. In the root directory, run the app by using `flutter run`.
+3. In the root directory, run the app by using `flutter run`. The HUMAN iOS SDK is the 5.3.3 Swift package.
 
 
 ### Ionic Demo App
@@ -45,7 +40,7 @@ HUMAN is a cybersecurity company that protects organizations by disrupting digit
 3. In the root directory, run `npm install`.
 4. iOS: 
     1. in the root directory run `npx cap sync ios` then run `ionic build` and `npx cap copy ios`.
-    2. Move to the ios/App directory, and run `pod install`.
+    2. Move to the ios/App directory, and run `pod install` (Capacitor). The HUMAN iOS SDK is the 5.3.3 Swift package, not a CocoaPod.
     3. Open the project with Xcode (`App.xcworkspace`) or run `npx cap open ios`.
     4. Run the app.
 5. Android:
