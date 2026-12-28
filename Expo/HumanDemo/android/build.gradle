@@ -9,7 +9,8 @@ buildscript {
   dependencies {
     classpath('com.android.tools.build:gradle')
     classpath('com.facebook.react:react-native-gradle-plugin')
-    classpath('org.jetbrains.kotlin:kotlin-gradle-plugin')
+    def kotlinVersion = findProperty('android.kotlinVersion')
+    classpath(kotlinVersion ? "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion" : 'org.jetbrains.kotlin:kotlin-gradle-plugin')
   }
 }
 
@@ -40,7 +41,8 @@ subprojects { subproject ->
     if (rootProject.findProperty('HUMAN_KEEP_AAR_METADATA_CHECKS') == 'true') {
       return
     }
-    // HUMAN Android 5.3.0 AndroidX transitives declare min AGP 9.1; Expo SDK 57 still uses AGP 8.x.
+    // HUMAN Android 5.3.0 AndroidX transitives declare min AGP 9.1; Expo SDK 58 is AGP 9-compatible
+    // but may still run below 9.1 depending on the host template. Keep the skip for safety.
     // Host-level androidx.core 1.18 pins (as in react-native-sdk) break Expo modules.
     // Opt out with HUMAN_KEEP_AAR_METADATA_CHECKS=true in gradle.properties.
     subproject.tasks.matching { it.name.endsWith('AarMetadata') }.configureEach {
